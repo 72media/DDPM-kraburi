@@ -1,22 +1,22 @@
 {
   "RNG01": {
-    "level": 3.49,
+    "level": 3.53,
     "bank": 4.83
   },
   "RNG02": {
-    "level": 1.19,
+    "level": 1.16,
     "bank": 2.016
   },
   "RNG03": {
-    "level": 0.38,
+    "level": 0.35,
     "bank": 4.157
   },
   "RNG04": {
-    "level": 1.71,
+    "level": 1.77,
     "bank": 4.5
   },
   "RNG05": {
-    "level": 2.07,
+    "level": 2.09,
     "bank": 2.366
   }
 }
