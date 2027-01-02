@@ -1,6 +1,6 @@
 {
   "RNG01": {
-    "level": 3.32,
+    "level": null,
     "bank": 4.83
   },
   "RNG02": {
@@ -8,15 +8,15 @@
     "bank": 2.016
   },
   "RNG03": {
-    "level": 0.19,
+    "level": null,
     "bank": 4.157
   },
   "RNG04": {
-    "level": 2.72,
+    "level": null,
     "bank": 4.5
   },
   "RNG05": {
-    "level": 2.22,
+    "level": null,
     "bank": 2.366
   }
 }
